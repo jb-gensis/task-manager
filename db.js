@@ -11,7 +11,7 @@ const pool = new Pool({
 
 pool
     .connect()
-    .then(() = console.log("Connect to PostgreSQL"))
+    .then(() => console.log("Connect to PostgreSQL"))
     .catch((err) => console.error("DB connection error", err));
 
 module.exports = pool;
